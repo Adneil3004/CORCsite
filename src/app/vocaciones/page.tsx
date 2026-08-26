@@ -4,7 +4,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { BookOpen, Heart, Users, ArrowRight, Church } from "lucide-react";
+import { BookOpen, Heart, Users, Church } from "lucide-react";
 
 export default function VocacionesPage() {
   return (
@@ -35,7 +35,7 @@ export default function VocacionesPage() {
               La Mies es <i className="font-serif">Mucha</i>
             </h1>
             <p className="text-lg md:text-xl text-white/90 font-light leading-relaxed max-w-2xl mx-auto">
-              Nuestra prioridad absoluta es el celo vocacional. Buscamos jóvenes dispuestos a entregar su vida por el Reino de Cristo.
+              Nuestra prioridad es el celo vocacional. Buscamos jóvenes dispuestos a entregar su vida por el Reino de Cristo.
             </p>
           </motion.div>
         </div>
@@ -45,7 +45,7 @@ export default function VocacionesPage() {
       <section className="py-24 px-6 bg-[#ac000e] text-white">
         <div className="max-w-4xl mx-auto text-center">
           <blockquote className="text-3xl md:text-5xl font-serif leading-tight italic">
-            "El Celo Vocacional es la prioridad absoluta de la Hermandad. Sin pastores, no hay Reino."
+            &ldquo;El celo vocacional es parte esencial de nuestro carisma, sin pastores no hay Reino&rdquo;
           </blockquote>
           <div className="mt-10 flex flex-wrap justify-center gap-8">
             <div className="flex flex-col items-center">
@@ -54,7 +54,7 @@ export default function VocacionesPage() {
             </div>
             <div className="w-px h-12 bg-white/20 hidden md:block" />
             <div className="flex flex-col items-center">
-              <span className="text-[#f2e41b] text-4xl font-headline font-black italic">2</span>
+                <span className="text-[#f2e41b] text-4xl font-headline font-black italic">3</span>
               <span className="text-[10px] uppercase tracking-widest font-headline opacity-80">Seminarios Propios</span>
             </div>
             <div className="w-px h-12 bg-white/20 hidden md:block" />
@@ -73,77 +73,53 @@ export default function VocacionesPage() {
             Nuestros Seminarios
           </h2>
           <h3 className="text-4xl md:text-6xl font-serif text-[#1f1c04]">
-            Forjando <i className="font-serif">Pastores</i> del Reino
+              Formando a los futuros pastores del Reino
           </h3>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 h-auto md:h-[800px]">
-          {/* Seminario Menor - Salvatierra */}
-          <motion.div 
-            whileHover={{ y: -10 }}
-            className="md:col-span-12 lg:col-span-7 bg-white rounded-[40px] overflow-hidden shadow-2xl relative group"
-          >
-            <Image
-              src="/CORCsite/imgs/voaciones.webp"
-              alt="Seminario Menor Salvatierra"
-              fill
-              className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-90"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
-            <div className="absolute bottom-12 left-12 right-12">
-              <span className="text-[#f2e41b] text-xs font-headline font-black uppercase tracking-widest mb-4 block">
-                Salvatierra, Guanajuato
-              </span>
-              <h4 className="text-3xl md:text-5xl font-serif text-white mb-6">
-                Seminario Menor de Cristo Rey
-              </h4>
-              <p className="text-white/80 max-w-lg mb-8 text-lg font-light">
-                "Ustedes son la pupila de mis ojos". Un espacio de discernimiento temprano y formación humana integral en el corazón del bajío.
-              </p>
-              <button className="bg-white text-black px-8 py-3 rounded-full font-headline font-black text-xs uppercase tracking-wider flex items-center gap-2 hover:bg-[#f2e41b] transition-colors">
-                Conocer Más <ArrowRight size={16} />
-              </button>
-            </div>
-          </motion.div>
-
-          {/* Seminario Mayor - Querétaro */}
-          <motion.div 
-            whileHover={{ y: -10 }}
-            className="md:col-span-12 lg:col-span-5 bg-[#1f1c04] rounded-[40px] overflow-hidden shadow-2xl relative group"
-          >
-            <Image
-              src="/CORCsite/imgs/semiQueretaro.webp"
-              alt="Seminario Mayor Querétaro"
-              fill
-              className="object-cover opacity-60 transition-transform duration-700 group-hover:scale-105"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#1f1c04]/90 via-[#1f1c04]/40 to-transparent" />
-            <div className="absolute bottom-12 left-10 right-10">
-              <span className="text-[#f2e41b] text-xs font-headline font-black uppercase tracking-widest mb-4 block">
-                Santiago de Querétaro
-              </span>
-              <h4 className="text-3xl font-serif text-white mb-6">
-                Seminario Mayor <br/>de la CORC
-              </h4>
-              <p className="text-white/70 mb-8 font-light italic">
-                Formación filosófica y teológica rigurosa para el ministerio sacerdotal en la hermandad.
-              </p>
-              <div className="flex flex-col gap-4 text-white/60 text-sm">
-                <div className="flex items-center gap-3">
-                  <div className="w-1.5 h-1.5 bg-[#f2e41b] rounded-full" />
-                  <span>Vida Comunitaria</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-1.5 h-1.5 bg-[#f2e41b] rounded-full" />
-                  <span>Celo Apostólico</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-1.5 h-1.5 bg-[#f2e41b] rounded-full" />
-                  <span>Fidelidad al Magisterio</span>
-                </div>
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          {[
+            {
+              name: "Seminario Mayor del Sagrado Corazón de Jesús",
+              address: "Priv. Circunvalación 1-6, Jardines de Querétaro, 76020 Santiago de Querétaro, Qro.",
+              image: "/CORCsite/imgs/semiQueretaro.webp",
+              alt: "Seminario Mayor del Sagrado Corazón de Jesús en Querétaro",
+            },
+            {
+              name: "Seminario Menor de Cristo Rey",
+              address: "Batanes 38, Batanes, 38900 Salvatierra, Gto.",
+              image: "/CORCsite/imgs/semisalvatierra.webp",
+              alt: "Seminario Menor de Cristo Rey en Salvatierra",
+            },
+            {
+              name: "Seminario de Olías del Rey",
+              address: "Olías del Rey, Toledo, España",
+              image: "/CORCsite/imgs/oliasDelRey.jpg",
+              alt: "Seminario en Olías del Rey, España",
+            },
+          ].map((seminary) => (
+            <motion.article
+              key={seminary.name}
+              whileHover={{ y: -10 }}
+              className="relative min-h-[600px] overflow-hidden rounded-[40px] bg-[#1f1c04] shadow-2xl group"
+            >
+              <Image
+                src={seminary.image}
+                alt={seminary.alt}
+                fill
+                className="object-cover opacity-80 transition-transform duration-700 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/45 to-transparent" />
+              <div className="absolute bottom-0 left-0 right-0 p-8 md:p-10">
+                <h4 className="text-3xl font-serif leading-tight text-white mb-5">
+                  {seminary.name}
+                </h4>
+                <p className="text-white/80 font-light leading-relaxed">
+                  {seminary.address}
+                </p>
               </div>
-            </div>
-          </motion.div>
+            </motion.article>
+          ))}
         </div>
       </section>
 
@@ -161,7 +137,7 @@ export default function VocacionesPage() {
           
           <div>
             <h2 className="text-sm font-headline font-black uppercase tracking-[0.3em] text-[#ac000e] mb-6">
-              Nuestra Filosofía
+              Nuestra espiritualidad
             </h2>
             <h3 className="text-4xl md:text-5xl font-serif text-[#1f1c04] mb-10 leading-tight">
               Un camino de <br/>

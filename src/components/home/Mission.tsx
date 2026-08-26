@@ -49,7 +49,7 @@ export default function Mission() {
           </motion.h2>
           <div className="h-1.5 w-24 bg-corc-red mx-auto rounded-full mb-6" />
           <p className="text-foreground/60 max-w-2xl mx-auto text-lg">
-            Como Sociedad de Vida Apostólica, buscamos la Gloria y Alabanza de Dios a través del celo por las vocaciones.
+            Somos una sociedad sacerdotal con la misión de extender el Reino de Cristo, en las Diócesis necesitadas de clero.
           </p>
         </div>
 

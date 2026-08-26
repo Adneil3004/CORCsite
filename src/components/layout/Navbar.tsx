@@ -9,6 +9,7 @@ import { motion, AnimatePresence } from "framer-motion";
 const navLinks = [
   { name: "Inicio", href: "/" },
   { name: "Historia", href: "/historia" },
+  { name: "Nuestro Fundador", href: "/nuestro-fundador" },
   { name: "Sedes", href: "/sedes" },
   { name: "Vocaciones", href: "/vocaciones" },
   { name: "Contacto", href: "/contacto" },
@@ -37,13 +38,13 @@ export default function Navbar() {
                 CORC
               </span>
               <span className="text-white font-headline font-bold text-[10px] uppercase tracking-widest hidden sm:block">
-                Operarios del Reino de Cristo
+                Confraternidad Operarios del Reino de Cristo
               </span>
             </div>
           </Link>
 
           {/* Desktop Links */}
-          <div className="hidden lg:flex items-center gap-10">
+          <div className="hidden xl:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
@@ -63,7 +64,7 @@ export default function Navbar() {
           {/* Mobile Toggle */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2 text-white hover:text-[#f2e41b] transition-colors"
+            className="xl:hidden p-2 text-white hover:text-[#f2e41b] transition-colors"
           >
             {isOpen ? <X size={28} /> : <Menu size={28} />}
           </button>
@@ -77,7 +78,7 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -20, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -20, scale: 0.95 }}
-            className="lg:hidden absolute top-24 left-4 right-4 bg-[#f2e41b] rounded-3xl shadow-2xl border border-black/5 p-8 overflow-hidden"
+            className="xl:hidden absolute top-24 left-4 right-4 bg-[#f2e41b] rounded-3xl shadow-2xl p-8 overflow-hidden"
           >
             <div className="flex flex-col gap-6">
               {navLinks.map((link) => (

@@ -14,27 +14,24 @@ export default function Hero() {
       </div>
 
       <div className="mx-auto max-w-7xl px-6 sm:px-5 lg:px-5 w-full relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center isolate">
 
           {/* Left Column: Typography & Content */}
-          <div className="lg:col-span-7 flex flex-col justify-center text-left">
+          <div className="lg:col-span-7 flex flex-col justify-center text-left relative z-20">
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
               className="mb-8"
             >
-              <h1 className="font-headline font-extrabold leading-[0.85] tracking-tight flex flex-col">
-                <span className="text-corc-black text-[4rem] md:text-[6rem] lg:text-[8rem] uppercase">
-                  Operarios
+              <h1 className="relative z-30 font-headline font-extrabold leading-[0.85] tracking-tight flex flex-col">
+                <span className="text-corc-red text-[3rem] md:text-[4.5rem] lg:text-[5rem] uppercase tracking-[-0.065em]">
+                  Confraternidad
                 </span>
-                <span className="text-corc-gold text-[4rem] md:text-[6rem] lg:text-[8rem] uppercase -mt-2">
-                  del
+                <span className="text-corc-black text-[3rem] md:text-[4.5rem] lg:text-[5.75rem] uppercase -mt-1">
+                  Operarios del Reino
                 </span>
-                <span className="text-corc-gold text-[4rem] md:text-[6rem] lg:text-[8rem] uppercase -mt-2">
-                  Reino
-                </span>
-                <span className="text-corc-red text-[4rem] md:text-[6rem] lg:text-[8rem] uppercase -mt-2">
+                <span className="text-corc-gold text-[3rem] md:text-[4.5rem] lg:text-[5.75rem] uppercase -mt-1">
                   de Cristo
                 </span>
               </h1>
@@ -65,7 +62,7 @@ export default function Hero() {
           </div>
 
           {/* Right Column: Floating Image & Badge */}
-          <div className="lg:col-span-5 relative flex justify-center lg:justify-end">
+          <div className="lg:col-span-5 relative z-0 flex justify-center lg:justify-start lg:-ml-24">
             <motion.div
               initial={{ opacity: 0, scale: 0.8, rotate: 5 }}
               animate={{ opacity: 1, scale: 1, rotate: 2 }}
@@ -88,7 +85,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20, rotate: -10 }}
               animate={{ opacity: 1, y: 0, rotate: -5 }}
               transition={{ duration: 0.6, delay: 1.2 }}
-              className="absolute -bottom-6 left-0 lg:-left-6 bg-[#6b671a] text-white p-6 rounded-[1.5rem] shadow-xl flex flex-col items-center justify-center leading-none"
+              className="absolute z-30 -bottom-8 left-0 lg:-left-8 bg-[#6b671a] text-white p-6 rounded-[1.5rem] shadow-xl flex flex-col items-center justify-center leading-none"
             >
               <span className="text-xs uppercase tracking-widest font-bold mb-1 opacity-80 text-corc-yellow">Est.</span>
               <span className="text-3xl font-headline font-extrabold tracking-tight">1963</span>
