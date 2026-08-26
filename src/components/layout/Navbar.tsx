@@ -19,7 +19,7 @@ export default function Navbar() {
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
-      <div className="w-full bg-[#f2e41b] shadow-md">
+      <div className="w-full bg-corc-navy border-b-[5px] border-corc-yellow shadow-md">
         <div className="max-w-7xl mx-auto px-6 sm:px-10 h-20 flex items-center justify-between">
           {/* Logo & Brand */}
           <Link href="/" className="flex items-center gap-3 group">
@@ -33,10 +33,10 @@ export default function Navbar() {
               />
             </div>
             <div className="flex flex-col">
-              <span className="text-[#ac000e] font-headline font-black text-xl leading-none uppercase tracking-tighter">
+              <span className="text-corc-yellow font-headline font-black text-xl leading-none uppercase tracking-tighter">
                 CORC
               </span>
-              <span className="text-[#1f1c04] font-headline font-bold text-[10px] uppercase tracking-widest hidden sm:block">
+              <span className="text-white font-headline font-bold text-[10px] uppercase tracking-widest hidden sm:block">
                 Operarios del Reino de Cristo
               </span>
             </div>
@@ -48,7 +48,7 @@ export default function Navbar() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-[#1f1c04] hover:text-[#ac000e] font-headline text-sm font-extrabold uppercase tracking-tight transition-colors relative group"
+                className="text-white hover:text-[#f2e41b] font-headline text-sm font-extrabold uppercase tracking-tight transition-colors relative group"
               >
                 {link.name}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#ac000e] transition-all duration-300 group-hover:w-full" />
@@ -63,7 +63,7 @@ export default function Navbar() {
           {/* Mobile Toggle */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2 text-[#1f1c04] hover:text-[#ac000e] transition-colors"
+            className="lg:hidden p-2 text-white hover:text-[#f2e41b] transition-colors"
           >
             {isOpen ? <X size={28} /> : <Menu size={28} />}
           </button>

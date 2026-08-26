@@ -25,13 +25,16 @@ export default function Hero() {
               className="mb-8"
             >
               <h1 className="font-headline font-extrabold leading-[0.85] tracking-tight flex flex-col">
-                <span className="text-corc-red text-[6rem] md:text-[8rem] lg:text-[10rem] uppercase">
+                <span className="text-corc-black text-[4rem] md:text-[6rem] lg:text-[8rem] uppercase">
                   Operarios
                 </span>
-                <span className="text-[#3a3520] text-[6rem] md:text-[8rem] lg:text-[10rem] uppercase -mt-4">
-                  del Reino
+                <span className="text-corc-gold text-[4rem] md:text-[6rem] lg:text-[8rem] uppercase -mt-2">
+                  del
                 </span>
-                <span className="text-corc-gold text-[6rem] md:text-[8rem] lg:text-[10rem] uppercase -mt-4">
+                <span className="text-corc-gold text-[4rem] md:text-[6rem] lg:text-[8rem] uppercase -mt-2">
+                  Reino
+                </span>
+                <span className="text-corc-red text-[4rem] md:text-[6rem] lg:text-[8rem] uppercase -mt-2">
                   de Cristo
                 </span>
               </h1>
