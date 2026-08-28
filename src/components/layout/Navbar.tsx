@@ -8,7 +8,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
   { name: "Inicio", href: "/" },
-  { name: "Historia", href: "/historia" },
+  { name: "Nosotros", href: "/historia" },
   { name: "Nuestro Fundador", href: "/nuestro-fundador" },
   { name: "Sedes", href: "/sedes" },
   { name: "Vocaciones", href: "/vocaciones" },
@@ -55,10 +55,10 @@ export default function Navbar() {
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#ac000e] transition-all duration-300 group-hover:w-full" />
               </Link>
             ))}
-            
-            <button className="bg-[#ac000e] text-white px-6 py-2 rounded-full font-headline font-black uppercase tracking-wider text-xs hover:bg-[#8e000b] transition-all active:scale-95">
+
+            <Link href="/portal" className="bg-[#ac000e] text-white px-6 py-2 rounded-full font-headline font-black uppercase tracking-wider text-xs hover:bg-[#8e000b] transition-all active:scale-95">
               Portal
-            </button>
+            </Link>
           </div>
 
           {/* Mobile Toggle */}
@@ -92,9 +92,9 @@ export default function Navbar() {
                 </Link>
               ))}
               <hr className="border-black/10" />
-              <button className="bg-[#ac000e] text-white px-8 py-4 rounded-2xl font-headline font-black uppercase text-center">
+              <Link href="/portal" onClick={() => setIsOpen(false)} className="bg-[#ac000e] text-white px-8 py-4 rounded-2xl font-headline font-black uppercase text-center">
                 Portal Miembros
-              </button>
+              </Link>
             </div>
           </motion.div>
         )}
