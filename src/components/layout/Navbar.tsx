@@ -57,14 +57,16 @@ export default function Navbar() {
             ))}
 
             <Link href="/portal" className="bg-[#ac000e] text-white px-6 py-2 rounded-full font-headline font-black uppercase tracking-wider text-xs hover:bg-[#8e000b] transition-all active:scale-95">
-              Portal
+              Iniciar sesión
             </Link>
           </div>
 
           {/* Mobile Toggle */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="xl:hidden p-2 text-white hover:text-[#f2e41b] transition-colors"
+            className="xl:hidden p-2 text-corc-yellow hover:text-white transition-colors"
+            aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
+            aria-expanded={isOpen}
           >
             {isOpen ? <X size={28} /> : <Menu size={28} />}
           </button>
@@ -78,7 +80,7 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -20, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -20, scale: 0.95 }}
-            className="xl:hidden absolute top-24 left-4 right-4 bg-[#f2e41b] rounded-3xl shadow-2xl p-8 overflow-hidden"
+            className="xl:hidden absolute top-24 left-4 right-4 bg-corc-navy rounded-3xl shadow-2xl p-8 overflow-hidden"
           >
             <div className="flex flex-col gap-6">
               {navLinks.map((link) => (
@@ -86,14 +88,14 @@ export default function Navbar() {
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className="text-[#1f1c04] font-headline font-black text-2xl uppercase tracking-tight hover:text-[#ac000e] transition-colors"
+                  className="text-corc-yellow font-headline font-black text-2xl uppercase tracking-tight hover:text-white transition-colors"
                 >
                   {link.name}
                 </Link>
               ))}
-              <hr className="border-black/10" />
-              <Link href="/portal" onClick={() => setIsOpen(false)} className="bg-[#ac000e] text-white px-8 py-4 rounded-2xl font-headline font-black uppercase text-center">
-                Portal Miembros
+              <hr className="border-white/20" />
+              <Link href="/portal" onClick={() => setIsOpen(false)} className="bg-corc-yellow text-corc-navy px-8 py-4 rounded-2xl font-headline font-black uppercase text-center transition-colors hover:bg-white">
+                Iniciar sesión
               </Link>
             </div>
           </motion.div>

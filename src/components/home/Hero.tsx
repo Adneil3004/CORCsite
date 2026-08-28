@@ -25,7 +25,7 @@ export default function Hero() {
               className="mb-8"
             >
               <h1 className="relative z-30 font-headline font-extrabold leading-[0.85] tracking-tight flex flex-col">
-                <span className="text-corc-red text-[3rem] md:text-[4.5rem] lg:text-[5rem] uppercase tracking-[-0.065em]">
+                <span className="text-corc-red text-[2.25rem] sm:text-[3rem] md:text-[4.5rem] lg:text-[5rem] uppercase tracking-[-0.065em]">
                   Confraternidad
                 </span>
                 <span className="text-corc-black text-[3rem] md:text-[4.5rem] lg:text-[5.75rem] uppercase -mt-1">
